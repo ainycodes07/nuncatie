@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <url>
+    <loc>https://ainycodes07.github.io/nuncatie/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://ainycodes07.github.io/nuncatie/menu.html</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://ainycodes07.github.io/nuncatie/about.html</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://ainycodes07.github.io/nuncatie/contact.html</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://ainycodes07.github.io/nuncatie/credits.html</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+
+  <!-- Add these once the pages exist:
+  <url><loc>https://ainycodes07.github.io/nuncatie/accessibility.html</loc><lastmod>YYYY-MM-DD</lastmod></url>
+  <url><loc>https://ainycodes07.github.io/nuncatie/sitemap.html</loc><lastmod>YYYY-MM-DD</lastmod></url>
+  <url><loc>https://ainycodes07.github.io/nuncatie/product-cookies-jar.html</loc><lastmod>YYYY-MM-DD</lastmod></url>
+  <url><loc>https://ainycodes07.github.io/nuncatie/product-cookies-pouch.html</loc><lastmod>YYYY-MM-DD</lastmod></url>
+  <url><loc>https://ainycodes07.github.io/nuncatie/product-brownies.html</loc><lastmod>YYYY-MM-DD</lastmod></url>
+  <url><loc>https://ainycodes07.github.io/nuncatie/product-bread.html</loc><lastmod>YYYY-MM-DD</lastmod></url>
+  -->
+
+</urlset>
