@@ -133,8 +133,9 @@ h4 {
     line-height: var(--lh-heading);
 }
 
+
 h2 {
-    font-size: clamp(var(--fs-xl), 1rem + 3vw, var(--fs-3xl));
+    font-size: clamp(var(--fs-l), 1rem + 3vw, var(--fs-2xl));
     font-weight: var(--fw-bold);
     text-transform: uppercase;
     color: var(--chocolate);
@@ -145,7 +146,7 @@ h2 {
 }
 
 p {
-    font-size: clamp(var(--fs-sm), 0.8rem + 0.6vw, var(--fs-lg));
+    font-size: clamp(var(--fs-xs), 0.8rem + 0.6vw, var(--fs-md));
     text-align: justify;
     color: var(--chocolate);
 }
@@ -161,14 +162,14 @@ a {
 }
 
 .title {
-    font-size: clamp(var(--fs-2xl), 1rem + 3vw, var(--fs-3xl));
+    font-size: clamp(var(--fs-xl), 1rem + 3vw, var(--fs-3xl));
     font-weight: var(--fw-bold);
     text-transform: capitalize;
     color: var(--heading);
 }
 
 .subtitle {
-    font-size: clamp(var(--fs-md), 0.8rem + 0.6vw, var(--fs-lg));
+    font-size: clamp(var(--fs-sm), 0.8rem + 0.6vw, var(--fs-lg));
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -504,6 +505,45 @@ a {
     .reasons-container a {
         width: 100%;
     }
+}
+
+/* ========== 7. MENU PAGE ========== */
+
+
+
+.menu {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5rem;
+}
+
+.menu-details {
+    list-style-type: none;
+    padding-left: 0;
+    font-family: var(--font-body);
+    font-size: clamp(var(--fs-xs), 0.8rem + 0.6vw, var(--fs-md));
+}
+
+.menu-item {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 5rem;
+}
+
+.menu-item img {
+    max-width: 50rem;
+    border-radius: 20px;
+}
+
+@media (max-width:768px) {
+    .menu-item {
+        flex-direction: column;
+    }
+
 }
 
 /* ========== MENU / PRODUCT / ABOUT / CONTACT / CART / CHECKOUT /
