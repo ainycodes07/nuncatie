@@ -584,6 +584,9 @@ a {
 }
 
 @media (max-width:768px) {
+    .menu{
+        max-width: 100%;
+    }
     .menu-item {
         flex-direction: column;
         margin: 0rem 0.25rem;
@@ -596,6 +599,76 @@ a {
     }
 
 }
+
+/* ========== 7. About PAGE ========== */
+
+.about{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2rem;
+    max-width: 60%;
+    margin: 2rem auto;
+}
+
+.about img{
+    max-width: 20rem;
+    max-height: 20rem;
+    border-radius: 20px;
+}
+
+.about-info{
+    display: flex;
+    flex-direction: column;
+    gap:2rem;
+}
+
+@media (max-width:768px){
+    .about{
+        max-width: 100%;
+        flex-direction: column;
+    }
+    .about img{
+        max-width: 15rem;
+        max-height: 15rem;
+    }
+}
+
+.insights{
+    text-align: center;
+}
+.insights h2{
+    text-transform: capitalize;
+    padding: 2rem 0;
+}
+.insights-container{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap:2rem;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 60%;
+    margin:4rem auto;
+}
+
+.insight-item{
+    max-width: 200px;
+    display: flex;
+    flex-direction: column;
+    gap:1.5rem;
+}
+
+.insight-item img{
+            width: 10rem;
+            /* Adjust to your icon size */
+            height: 10rem;
+            object-fit: contain;
+            /* Turns black icons into warm cream (#F5EFE6) */
+            filter: brightness(0) saturate(100%) invert(90%) sepia(78%) saturate(5168%) hue-rotate(304deg) brightness(105%) contrast(108%);
+        }
+
 
 /* ========== MENU / PRODUCT / ABOUT / CONTACT / CART / CHECKOUT /
    THANK YOU / SITEMAP / ACCESSIBILITY: add as you build them ========== */
